@@ -1,0 +1,97 @@
+/* Style général */
+body {
+  font-family: tahoma, geneva, verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f18f1f;
+  color: #333
+}
+
+/* Titre principal */
+#titre-principal {
+  color: #fc9535; /* orange */
+  font-size: 3.5em;
+}
+
+/* Header */
+header {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav ul li a:hover { text-decoration: underline; 
+  color: white;
+  text-decoration: none;
+}
+
+/* Sections */
+#section1, #section2 {
+  padding: 20px;
+  margin: 20px;
+  background: rgb(252, 252, 252);
+  border-radius: 30px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+#section1 p {
+    color: blue;
+}
+
+#section2 p{
+    color:green;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+#contact {
+  background-color: #f4f4f4;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 30px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+#contact h2 {
+  color: #ec8b1c;
+  margin-bottom: 15px;
+}
+
+#contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#contact input, #contact button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#contact button {
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+#contact button:hover {
+  background-color: #45a049;
+}
+html { scroll-behavior: smooth; }
